@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS tbl_units_kerja (
+    id SERIAL PRIMARY KEY,
+    kode_unit VARCHAR(20) UNIQUE NOT NULL,
+    nama_unit VARCHAR(100) NOT NULL,
+    deskripsi TEXT DEFAULT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT NULL
+);

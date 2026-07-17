@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS tbl_jabatan (
+    id SERIAL PRIMARY KEY,
+    kode_jabatan VARCHAR(20) UNIQUE NOT NULL,
+    nama_jabatan VARCHAR(100) NOT NULL,
+    level INTEGER NOT NULL,
+    deskripsi TEXT DEFAULT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT NULL
+);
